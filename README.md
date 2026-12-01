@@ -29,9 +29,3 @@
 
 
 #
-
-<div align="left">
-  <img src="https://raw.githubusercontent.com/bianca075/bianca075/output/snake-custom.svg?v=2" alt="Snake animation" />
-</div>
-
-#
