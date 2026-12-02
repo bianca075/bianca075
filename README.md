@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=A78BFA&size=50&center=false&vCenter=true&width=1000&lines=Olá,+seja+bem+vindo+ao+meu+perfil!)](https://git.io/typing-svg)
 
-.
+Bacharela em Ciência da Computação pela Universidade Positivo, com foco em Inteligência Artificial e Machine Learning. Experiência no desenvolvimento de agentes conversacionais com LLMs, pipelines RAG, integrações via APIs REST e modelagem preditiva (XGBoost e Scikit-learn).
 
 #
 
